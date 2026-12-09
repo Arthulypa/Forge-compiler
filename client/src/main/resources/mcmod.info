@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "meuclient",
+    "name": "MeuClient",
+    "description": "Mod de PvP e utilidade com ClickGUI.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Malhadin"]
+  }
+]
